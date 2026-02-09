@@ -12,8 +12,9 @@ function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
 
+      <Route path="/" element={<Dashboard />} />
+
       <Route element={<ProtectedRoute />}>
-        <Route path="/" element={<Dashboard />} />
         <Route path="/booking/:id" element={<Booking />} />
         <Route path="/booking/success/:movieId/:cinemaId/:date/:time" element={<BookingConfirmation />} />
       </Route>

@@ -99,13 +99,24 @@ export default function Dashboard() {
                         BHARATH<span className="text-cinemaGold">SCREEN</span>
                     </h1>
                     <div className="flex items-center gap-6">
-                        <span className="hidden text-sm font-bold text-gray-300 md:block drop-shadow-md">Hi, {user?.username || user?.name || user?.email?.split('@')[0]}</span>
-                        <button
-                            onClick={logout}
-                            className="rounded-full bg-white/10 border border-white/20 px-5 py-2 text-xs font-bold uppercase tracking-wide text-white transition-all hover:bg-cinemaGold hover:text-black hover:border-cinemaGold backdrop-blur-sm"
-                        >
-                            Logout
-                        </button>
+                        {user ? (
+                            <>
+                                <span className="hidden text-sm font-bold text-gray-300 md:block drop-shadow-md">Hi, {user?.username || user?.name || user?.email?.split('@')[0]}</span>
+                                <button
+                                    onClick={logout}
+                                    className="rounded-full bg-white/10 border border-white/20 px-5 py-2 text-xs font-bold uppercase tracking-wide text-white transition-all hover:bg-cinemaGold hover:text-black hover:border-cinemaGold backdrop-blur-sm"
+                                >
+                                    Logout
+                                </button>
+                            </>
+                        ) : (
+                            <button
+                                onClick={() => navigate('/login')}
+                                className="rounded-full bg-cinemaGold border border-cinemaGold px-6 py-2 text-xs font-bold uppercase tracking-wide text-black transition-all hover:bg-white hover:border-white shadow-[0_0_15px_rgba(245,197,24,0.4)]"
+                            >
+                                Login
+                            </button>
+                        )}
                     </div>
                 </div>
             </nav>
