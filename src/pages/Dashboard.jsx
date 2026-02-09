@@ -99,7 +99,7 @@ export default function Dashboard() {
                         BHARATH<span className="text-cinemaGold">SCREEN</span>
                     </h1>
                     <div className="flex items-center gap-6">
-                        <span className="hidden text-sm font-bold text-gray-300 md:block drop-shadow-md">Hi, {user?.username}</span>
+                        <span className="hidden text-sm font-bold text-gray-300 md:block drop-shadow-md">Hi, {user?.username || user?.name || user?.email?.split('@')[0]}</span>
                         <button
                             onClick={logout}
                             className="rounded-full bg-white/10 border border-white/20 px-5 py-2 text-xs font-bold uppercase tracking-wide text-white transition-all hover:bg-cinemaGold hover:text-black hover:border-cinemaGold backdrop-blur-sm"

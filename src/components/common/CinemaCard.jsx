@@ -10,7 +10,7 @@ export default function CinemaCard({ cinema, onSelect, showTimes }) {
             {/* Header */}
             <div className="flex items-start justify-between mb-4">
                 <div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-cinemaGold transition-colors cursor-pointer" onClick={onSelect}>
+                    <h3 className="text-xl font-bold text-white group-hover:text-cinemaGold transition-colors cursor-pointer" onClick={() => onSelect(showTimes[0])}>
                         {cinema.name}
                     </h3>
                     <div className="mt-1 flex items-center gap-2 text-sm text-gray-400">
@@ -38,7 +38,7 @@ export default function CinemaCard({ cinema, onSelect, showTimes }) {
                 {showTimes.map((time, index) => (
                     <button
                         key={index}
-                        onClick={onSelect}
+                        onClick={() => onSelect(time)}
                         className="group/time flex flex-col items-center justify-center rounded-lg border border-white/10 bg-white/5 py-2 transition-all hover:border-cinemaGold hover:bg-cinemaGold hover:text-black"
                     >
                         <span className="text-xs font-bold">{time}</span>
@@ -67,7 +67,7 @@ export default function CinemaCard({ cinema, onSelect, showTimes }) {
                 <div className="flex items-center gap-2">
                     <span className="text-xs text-gray-400">from <span className="text-white font-bold">₹250</span></span>
                     <button
-                        onClick={onSelect}
+                        onClick={() => onSelect(showTimes[0])}
                         className="rounded bg-cinemaGold px-4 py-1.5 text-xs font-bold text-black shadow-lg shadow-cinemaGold/20 transition-all hover:bg-white hover:scale-105"
                     >
                         Select

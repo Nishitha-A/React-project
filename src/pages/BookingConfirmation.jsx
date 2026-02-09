@@ -141,14 +141,6 @@ export default function BookingConfirmation() {
                             <p className="font-bold text-cinemaGold text-lg px-2 rounded bg-cinemaGold/10 inline-block">₹{totalPrice}</p>
                         </div>
                     </div>
-
-                    {/* QR Code */}
-                    <div className="mt-8 flex flex-col items-center justify-center border-t border-white/5 pt-6">
-                        <div className="bg-white p-2 rounded-lg">
-                            <QrCode size={80} className="text-black" />
-                        </div>
-                        <p className="text-[10px] text-gray-500 mt-2 uppercase tracking-wider">Scan at Entry</p>
-                    </div>
                 </div>
 
                 {/* Bottom Gold Bar */}
@@ -158,14 +150,8 @@ export default function BookingConfirmation() {
             {/* Action Buttons */}
             <div className="mt-10 flex flex-col md:flex-row gap-4 w-full max-w-md px-6 z-10">
                 <button
-                    className="flex-1 flex items-center justify-center gap-2 rounded-xl border border-cinemaGold/30 bg-cinemaGold/10 py-3 text-cinemaGold font-bold uppercase tracking-wider transition-all hover:bg-cinemaGold hover:text-black"
-                >
-                    <Download size={18} />
-                    Download Ticket
-                </button>
-                <button
                     onClick={() => navigate('/')}
-                    className="flex-1 flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 py-3 text-white font-bold uppercase tracking-wider transition-all hover:bg-white/10"
+                    className="flex-1 flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 py-3 text-white font-bold uppercase tracking-wider transition-all hover:bg-white/10 cursor-pointer"
                 >
                     <Home size={18} />
                     Back to Home

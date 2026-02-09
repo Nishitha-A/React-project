@@ -10,6 +10,7 @@ export default function Booking() {
     const [selectedDate, setSelectedDate] = useState(0);
     const [selectedCity, setSelectedCity] = useState("Delhi"); // Default to Delhi or match user location
     const [selectedFormat, setSelectedFormat] = useState("All");
+    const [selectedShow, setSelectedShow] = useState(null);
 
     // Movie Data Fetching
     const [movie, setMovie] = useState(null);
@@ -71,8 +72,33 @@ export default function Booking() {
         };
     });
 
-    const handleCinemaSelect = (cinemaId) => {
-        navigate(`/booking/${id}/${cinemaId}`);
+    const handleCinemaSelect = (cinemaId, time) => {
+        // Find cinema details
+        const cinema = CINEMAS.find(c => c.id === cinemaId);
+
+        // Simple pricing logic based on format
+        let price = 250;
+        if (cinema.type === "IMAX") price = 450;
+        else if (cinema.type === "Gold Class") price = 850;
+        else if (cinema.type === "4DX") price = 500;
+        else if (cinema.type === "Premium") price = 350;
+
+        setSelectedShow({
+            cinema,
+            time,
+            price
+        });
+    };
+
+    const handleProceed = () => {
+        if (selectedShow) {
+            navigate(`/booking/success/${id}/${selectedShow.cinema.id}/${selectedDate}/${selectedShow.time}`, {
+                state: {
+                    seats: ["General Admission"],
+                    totalPrice: selectedShow.price
+                }
+            });
+        }
     };
 
     return (
@@ -189,7 +215,7 @@ export default function Booking() {
                             key={cinema.id}
                             cinema={cinema}
                             showTimes={TIME_SLOTS}
-                            onSelect={() => handleCinemaSelect(cinema.id)}
+                            onSelect={(time) => handleCinemaSelect(cinema.id, time)}
                         />
                     ))
                 ) : (
@@ -199,6 +225,29 @@ export default function Booking() {
                 )}
             </div>
 
+            {/* Sticky Summary Footer */}
+            <div className={`fixed bottom-0 left-0 w-full bg-[#0A0A0A] border-t border-cinemaGold/20 shadow-[0_-10px_40px_rgba(0,0,0,0.8)] px-6 py-4 transition-transform duration-500 z-50 ${selectedShow ? 'translate-y-0' : 'translate-y-full'}`}>
+                <div className="mx-auto max-w-4xl flex items-center justify-between">
+                    <div>
+                        <p className="text-gray-400 text-xs uppercase tracking-wider mb-1">You Selected</p>
+                        <h4 className="text-white font-bold text-sm md:text-base flex flex-col md:flex-row md:items-center md:gap-2">
+                            <span>{movie.title}</span>
+                            <span className="hidden md:inline text-gray-600">•</span>
+                            <span className="text-cinemaGold">{selectedShow?.cinema.name}</span>
+                        </h4>
+                        <p className="text-gray-400 text-sm mt-1">
+                            {dates[selectedDate].day}, {dates[selectedDate].date} {dates[selectedDate].month} at <span className="text-white font-bold">{selectedShow?.time}</span>
+                        </p>
+                    </div>
+
+                    <button
+                        onClick={handleProceed}
+                        className="bg-cinemaGold text-black font-black uppercase tracking-wider px-8 py-3 rounded-lg shadow-[0_0_20px_rgba(245,197,24,0.3)] hover:bg-white hover:scale-105 transition-all text-sm md:text-base"
+                    >
+                        Book Tickets
+                    </button>
+                </div>
+            </div>
         </div>
     );
 }

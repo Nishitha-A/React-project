@@ -65,7 +65,7 @@ export default function Register() {
 
                 <div className="flex flex-col items-center mb-4">
                     <div className="w-12 h-12 rounded-full bg-cinemaGold/10 flex items-center justify-center mb-4 text-cinemaGold border border-cinemaGold/20">
-                        <img src="logo2.png" alt="logo" className="w-12 h-12 border border-cinemaGold/20 rounded-full" />
+                        <img src="logo2.png" alt="logo" className="w-12 h-12 border-4 border-cinemaGold/20 rounded-full" />
                     </div>
                     <h1 className="text-3xl font-black text-white tracking-tighter">
                         Join BHARAT<span className="text-cinemaGold">SCREEN</span>
