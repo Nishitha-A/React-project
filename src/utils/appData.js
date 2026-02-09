@@ -20,7 +20,7 @@ export const CINEMAS = [
 
 export const TIME_SLOTS = ["09:30 AM", "12:45 PM", "04:15 PM", "08:00 PM", "11:15 PM"];
 
-export const OMDB_API_KEY = import.meta.env.VITE_OMDB_API_KEY;
+export const OMDB_API_KEY = import.meta.env.VITE_OMDB_API_KEY || "ae8c4046";
 
 export const MOVIE_IDS = [
     "tt15239678", // Dune: Part Two
