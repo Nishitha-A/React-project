@@ -8,7 +8,7 @@ export default function BottomNav({ searchTerm, setSearchTerm, selectedCity, set
 
                 {/* Search Input */}
                 <div className="relative w-full md:w-64 group flex items-center">
-                    <Search className="text-gray-500 group-focus-within:text-cinemaGold transition-colors" size={18} />
+                    <Search className="text-gray-500 group-focus-within:text-cinemaRed transition-colors" size={18} />
                     <input
                         type="text"
                         placeholder="Search movies..."
@@ -25,7 +25,7 @@ export default function BottomNav({ searchTerm, setSearchTerm, selectedCity, set
 
                 {/* City Dropdown */}
                 <div className="relative w-full md:w-48 group flex items-center">
-                    <MapPin className="text-cinemaGold shrink-0" size={18} />
+                    <MapPin className="text-cinemaRed shrink-0" size={18} />
                     <select
                         className="w-full h-10 appearance-none bg-transparent pl-3 pr-8 text-sm text-white font-medium focus:outline-none cursor-pointer"
                         value={selectedCity}
@@ -40,13 +40,13 @@ export default function BottomNav({ searchTerm, setSearchTerm, selectedCity, set
                     {/* Custom Arrow */}
                     <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none">
                         <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-gray-500 group-hover:text-cinemaGold transition-colors" />
+                            <path d="M1 1L5 5L9 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-gray-500 group-hover:text-cinemaRed transition-colors" />
                         </svg>
                     </div>
                 </div>
 
                 {/* Filter Button (Visual) */}
-                <button className="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-cinemaGold text-black hover:bg-white transition-colors shadow-lg shadow-cinemaGold/20">
+                <button className="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-cinemaRed text-black hover:bg-white transition-colors shadow-lg shadow-cinemaRed/20">
                     <SlidersHorizontal size={18} />
                 </button>
 

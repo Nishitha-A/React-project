@@ -5,7 +5,7 @@ export default function MovieCard({ movie }) {
     return (
         <Link
             to={`/booking/${movie.id}`}
-            className="group relative block aspect-[2/3] w-full overflow-hidden rounded-lg bg-gray-900 shadow-xl transition-all duration-300 hover:scale-105 hover:z-20 hover:shadow-2xl hover:shadow-cinemaGold/20 hover:ring-2 hover:ring-cinemaGold/50"
+            className="group relative block aspect-[2/3] w-full overflow-hidden rounded-lg bg-gray-900 shadow-xl transition-all duration-300 hover:scale-105 hover:z-20 hover:shadow-2xl hover:shadow-cinemaRed/20 hover:ring-2 hover:ring-cinemaRed/50"
         >
             {/* Poster Image - 90% height visually or full cover */}
             <img
@@ -25,21 +25,21 @@ export default function MovieCard({ movie }) {
 
                 <div className="mt-2 text-sm text-gray-200">
                     <div className="flex items-center gap-2 mb-1">
-                        <Calendar size={14} className="text-cinemaGold" />
+                        <Calendar size={14} className="text-cinemaRed" />
                         <span>{movie.year}</span>
                     </div>
                     <div className="flex items-center gap-2 mb-1">
-                        <Languages size={14} className="text-cinemaGold" />
+                        <Languages size={14} className="text-cinemaRed" />
                         <span>{movie.language}</span>
                     </div>
                 </div>
 
                 <div className="mt-3 flex items-center justify-between border-t border-white/20 pt-3">
-                    <div className="flex items-center gap-1.5 text-cinemaGold">
+                    <div className="flex items-center gap-1.5 text-cinemaRed">
                         <Star size={18} fill="currentColor" />
                         <span className="font-bold text-white text-lg">{movie.rating}</span>
                     </div>
-                    <span className="text-xs font-semibold uppercase tracking-wider text-cinemaGold/80 border border-cinemaGold/30 px-2 py-1 rounded">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-cinemaRed/80 border border-cinemaRed/30 px-2 py-1 rounded">
                         Book Now
                     </span>
                 </div>

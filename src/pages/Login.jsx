@@ -41,18 +41,18 @@ export default function Login() {
                 className="absolute top-0 left-0 w-full h-full bg-cover bg-center opacity-40 pointer-events-none"
                 style={{ backgroundImage: "url('https://www.shutterstock.com/image-photo/see-white-screen-cinema-room-600nw-2642773297.jpg')" }}
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-yellow-200/20 to-yellow pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-red-900/20 to-cinemaRed/10 pointer-events-none" />
 
 
             <div className="w-full max-w-md rounded-2xl bg-[#121212] p-8 shadow-[0_0_50px_rgba(0,0,0,0.8)] border border-white/50 relative z-10 backdrop-blur-sm">
 
                 <div className="flex flex-col items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-cinemaGold/10 flex items-center justify-center mb-4 text-cinemaGold border border-cinemaGold/20">
-                        <img src="logo2.png" alt="logo" className="w-12 h-12 border-4 border-cinemaGold/20 rounded-full" />
-                        
+                    <div className="w-12 h-12 rounded-full bg-cinemaRed/10 flex items-center justify-center mb-4 text-cinemaRed border border-cinemaRed/20">
+                        <img src="logo2.png" alt="logo" className="w-12 h-12 border-4 border-cinemaRed/20 rounded-full" />
+
                     </div>
                     <h1 className="text-3xl font-black text-white tracking-tighter">
-                        BHARAT<span className="text-cinemaGold">SCREEN</span>
+                        BHARAT<span className="text-cinemaRed">SCREEN</span>
                     </h1>
                     <p className="text-gray-400 mt-2 text-sm">
                         Welcome back! Please login to continue.
@@ -74,7 +74,7 @@ export default function Login() {
                             type="email"
                             id="email"
                             required
-                            className="w-full rounded-lg bg-black/50 border border-white/50 p-3 text-white focus:border-cinemaGold focus:ring-1 focus:ring-cinemaGold focus:outline-none transition-all placeholder:text-gray-700"
+                            className="w-full rounded-lg bg-black/50 border border-white/50 p-3 text-white focus:border-cinemaRed focus:ring-1 focus:ring-cinemaRed focus:outline-none transition-all placeholder:text-gray-700"
                             placeholder="user@gmail.com"
                             value={formData.email}
                             onChange={handleChange}
@@ -90,7 +90,7 @@ export default function Login() {
                                 type={showPassword ? "text" : "password"}
                                 id="password"
                                 required
-                                className="w-full rounded-lg bg-black/50 border border-white/50 p-3 text-white focus:border-cinemaGold focus:ring-1 focus:ring-cinemaGold focus:outline-none transition-all pr-10 placeholder:text-gray-700"
+                                className="w-full rounded-lg bg-black/50 border border-white/50 p-3 text-white focus:border-cinemaRed focus:ring-1 focus:ring-cinemaRed focus:outline-none transition-all pr-10 placeholder:text-gray-700"
                                 placeholder="••••••••"
                                 value={formData.password}
                                 onChange={handleChange}
@@ -98,7 +98,7 @@ export default function Login() {
                             <button
                                 type="button"
                                 onClick={() => setShowPassword(!showPassword)}
-                                className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-cinemaGold transition-colors"
+                                className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-cinemaRed transition-colors"
                             >
                                 {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
                             </button>
@@ -107,7 +107,7 @@ export default function Login() {
 
                     <button
                         type="submit"
-                        className="w-full rounded-lg bg-cinemaGold p-3 font-bold text-black uppercase tracking-wider hover:bg-white hover:scale-[1.02] active:scale-[0.98] transition-all shadow-[0_0_20px_rgba(245,197,24,0.3)]"
+                        className="w-full rounded-lg bg-cinemaRed p-3 font-bold text-black uppercase tracking-wider hover:bg-white hover:scale-[1.02] active:scale-[0.98] transition-all shadow-[0_0_20px_rgba(229,9,20,0.3)]"
                     >
                         Sign In
                     </button>
@@ -115,7 +115,7 @@ export default function Login() {
 
                 <p className="mt-8 text-center text-sm text-gray-500">
                     Don't have an account?{' '}
-                    <Link to="/register" className="text-cinemaGold font-bold hover:text-white hover:underline transition-colors">
+                    <Link to="/register" className="text-cinemaRed font-bold hover:text-white hover:underline transition-colors">
                         Create Access
                     </Link>
                 </p>

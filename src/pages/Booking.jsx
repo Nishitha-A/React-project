@@ -47,7 +47,7 @@ export default function Booking() {
     if (loading) {
         return (
             <div className="min-h-screen bg-cinemaDark flex items-center justify-center">
-                <div className="w-12 h-12 border-4 border-cinemaGold border-t-transparent rounded-full animate-spin"></div>
+                <div className="w-12 h-12 border-4 border-cinemaRed border-t-transparent rounded-full animate-spin"></div>
             </div>
         );
     }
@@ -102,7 +102,7 @@ export default function Booking() {
     };
 
     return (
-        <div className="min-h-screen bg-cinemaDark font-sans text-gray-100 selection:bg-cinemaGold selection:text-black pb-20">
+        <div className="min-h-screen bg-cinemaDark font-sans text-gray-100 selection:bg-cinemaRed selection:text-black pb-20">
 
             {/* Enhanced Movie Header */}
             <header className="relative w-full h-[50vh] overflow-hidden">
@@ -115,7 +115,7 @@ export default function Booking() {
                 <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-12 max-w-7xl mx-auto">
                     <button
                         onClick={() => navigate(-1)}
-                        className="absolute top-6 left-6 p-2 bg-black/40 backdrop-blur-md rounded-full text-white hover:bg-cinemaGold hover:text-black transition-all"
+                        className="absolute top-6 left-6 p-2 bg-black/40 backdrop-blur-md rounded-full text-white hover:bg-cinemaRed hover:text-black transition-all"
                     >
                         <ArrowLeft size={24} />
                     </button>
@@ -131,7 +131,7 @@ export default function Booking() {
                             <div className="flex flex-wrap items-center gap-4 text-sm md:text-base text-gray-300">
                                 <span className="bg-white/10 px-3 py-1 rounded-full border border-white/10">{movie.language}</span>
                                 <span className="bg-white/10 px-3 py-1 rounded-full border border-white/10">{movie.genre}</span>
-                                <span className="text-cinemaGold font-bold flex items-center gap-1">★ {movie.rating}</span>
+                                <span className="text-cinemaRed font-bold flex items-center gap-1">★ {movie.rating}</span>
                                 <span>• {movie.duration}</span>
                             </div>
                         </div>
@@ -150,7 +150,7 @@ export default function Booking() {
                                 key={index}
                                 onClick={() => setSelectedDate(index)}
                                 className={`flex flex-col items-center min-w-[70px] p-3 rounded-xl transition-all border ${selectedDate === index
-                                    ? 'bg-cinemaGold text-black border-cinemaGold shadow-[0_0_15px_rgba(255,230,0,0.3)] scale-105'
+                                    ? 'bg-cinemaRed text-black border-cinemaRed shadow-[0_0_15px_rgba(229,9,20,0.3)] scale-105'
                                     : 'bg-black/40 text-gray-400 border-white/5 hover:bg-white/5 hover:border-white/20'
                                     }`}
                             >
@@ -165,11 +165,11 @@ export default function Booking() {
                     <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
                         <div className="flex items-center gap-4">
                             <div className="relative group">
-                                <MapPin size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-cinemaGold" />
+                                <MapPin size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-cinemaRed" />
                                 <select
                                     value={selectedCity}
                                     onChange={(e) => setSelectedCity(e.target.value)}
-                                    className="pl-10 pr-8 py-2 bg-black/40 border border-white/10 rounded-lg text-white appearance-none focus:outline-none focus:border-cinemaGold hover:bg-white/5 transition-all text-sm font-medium cursor-pointer"
+                                    className="pl-10 pr-8 py-2 bg-black/40 border border-white/10 rounded-lg text-white appearance-none focus:outline-none focus:border-cinemaRed hover:bg-white/5 transition-all text-sm font-medium cursor-pointer"
                                 >
                                     {CITIES.map(city => <option key={city} value={city}>{city}</option>)}
                                 </select>
@@ -184,7 +184,7 @@ export default function Booking() {
                                         key={format}
                                         onClick={() => setSelectedFormat(format)}
                                         className={`px-4 py-1.5 rounded-md text-xs font-bold transition-all ${selectedFormat === format
-                                            ? 'bg-white/10 text-cinemaGold shadow-sm'
+                                            ? 'bg-white/10 text-cinemaRed shadow-sm'
                                             : 'text-gray-400 hover:text-white'
                                             }`}
                                     >
@@ -205,7 +205,7 @@ export default function Booking() {
             {/* Cinema List */}
             <div className="max-w-5xl mx-auto px-4 mt-12 space-y-6">
                 <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
-                    <Calendar size={20} className="text-cinemaGold" />
+                    <Calendar size={20} className="text-cinemaRed" />
                     Available Cinemas in {selectedCity}
                 </h3>
 
@@ -226,14 +226,14 @@ export default function Booking() {
             </div>
 
             {/* Sticky Summary Footer */}
-            <div className={`fixed bottom-0 left-0 w-full bg-[#0A0A0A] border-t border-cinemaGold/20 shadow-[0_-10px_40px_rgba(0,0,0,0.8)] px-6 py-4 transition-transform duration-500 z-50 ${selectedShow ? 'translate-y-0' : 'translate-y-full'}`}>
+            <div className={`fixed bottom-0 left-0 w-full bg-[#0A0A0A] border-t border-cinemaRed/20 shadow-[0_-10px_40px_rgba(0,0,0,0.8)] px-6 py-4 transition-transform duration-500 z-50 ${selectedShow ? 'translate-y-0' : 'translate-y-full'}`}>
                 <div className="mx-auto max-w-4xl flex items-center justify-between">
                     <div>
                         <p className="text-gray-400 text-xs uppercase tracking-wider mb-1">You Selected</p>
                         <h4 className="text-white font-bold text-sm md:text-base flex flex-col md:flex-row md:items-center md:gap-2">
                             <span>{movie.title}</span>
                             <span className="hidden md:inline text-gray-600">•</span>
-                            <span className="text-cinemaGold">{selectedShow?.cinema.name}</span>
+                            <span className="text-cinemaRed">{selectedShow?.cinema.name}</span>
                         </h4>
                         <p className="text-gray-400 text-sm mt-1">
                             {dates[selectedDate].day}, {dates[selectedDate].date} {dates[selectedDate].month} at <span className="text-white font-bold">{selectedShow?.time}</span>
@@ -242,7 +242,7 @@ export default function Booking() {
 
                     <button
                         onClick={handleProceed}
-                        className="bg-cinemaGold text-black font-black uppercase tracking-wider px-8 py-3 rounded-lg shadow-[0_0_20px_rgba(245,197,24,0.3)] hover:bg-white hover:scale-105 transition-all text-sm md:text-base"
+                        className="bg-cinemaRed text-black font-black uppercase tracking-wider px-8 py-3 rounded-lg shadow-[0_0_20px_rgba(229,9,20,0.3)] hover:bg-white hover:scale-105 transition-all text-sm md:text-base"
                     >
                         Book Tickets
                     </button>

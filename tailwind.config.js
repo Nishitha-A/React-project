@@ -9,10 +9,10 @@ export default {
       colors: {
         cinemaDark: '#141414',
         cinemaGray: '#2F2F2F',
-        cinemaGold: {
-          DEFAULT: '#FFE600', // Electric Yellow (New)
-          hover: '#FFD700',   // Slightly darker/richer on hover
-          glow: 'rgba(255, 230, 0, 0.5)'
+        cinemaRed: {
+          DEFAULT: '#E50914', // Netflix Red
+          hover: '#B20710',   // Darker Red on hover
+          glow: 'rgba(229, 9, 20, 0.5)'
         }
       }
     },

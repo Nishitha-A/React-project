@@ -79,21 +79,21 @@ export default function BookingConfirmation() {
         <div className="min-h-screen bg-black font-sans text-gray-100 flex flex-col items-center justify-center p-6 relative overflow-hidden">
 
             {/* Ambient Background Glow */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-cinemaGold/10 blur-[120px] rounded-full pointer-events-none" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-cinemaRed/10 blur-[120px] rounded-full pointer-events-none" />
 
             {/* Success Message */}
             <div className="text-center mb-10 z-10 animate-fade-in-up">
-                <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-cinemaGold/20 text-cinemaGold mb-4 shadow-[0_0_30px_rgba(245,197,24,0.3)]">
+                <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-cinemaRed/20 text-cinemaRed mb-4 shadow-[0_0_30px_rgba(229,9,20,0.3)]">
                     <CheckCircle size={32} />
                 </div>
-                <h1 className="text-3xl md:text-4xl font-black text-cinemaGold tracking-tight mb-2 drop-shadow-lg">
+                <h1 className="text-3xl md:text-4xl font-black text-cinemaRed tracking-tight mb-2 drop-shadow-lg">
                     Booking Confirmed!
                 </h1>
                 <p className="text-gray-400">Your ticket has been successfully booked.</p>
             </div>
 
             {/* The Golden Ticket */}
-            <div className="relative w-full max-w-sm md:max-w-md bg-gradient-to-b from-[#1a1a1a] to-black border border-cinemaGold/30 rounded-3xl shadow-[0_0_50px_rgba(0,0,0,0.8)] overflow-hidden z-10 ticket-container animate-ticket-appear">
+            <div className="relative w-full max-w-sm md:max-w-md bg-gradient-to-b from-[#1a1a1a] to-black border border-cinemaRed/30 rounded-3xl shadow-[0_0_50px_rgba(0,0,0,0.8)] overflow-hidden z-10 ticket-container animate-ticket-appear">
 
                 {/* Poster Header */}
                 <div className="relative h-48">
@@ -101,7 +101,7 @@ export default function BookingConfirmation() {
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a] via-transparent to-transparent" />
                     <div className="absolute bottom-4 left-6">
                         <h2 className="text-2xl font-black text-white leading-none drop-shadow-md">{movie.title}</h2>
-                        <p className="text-cinemaGold font-bold text-sm mt-1">{movie.language} • {movie.genre}</p>
+                        <p className="text-cinemaRed font-bold text-sm mt-1">{movie.language} • {movie.genre}</p>
                     </div>
                 </div>
 
@@ -122,7 +122,7 @@ export default function BookingConfirmation() {
                         </div>
                         <div className="text-right">
                             <p className="text-gray-500 uppercase text-[10px] tracking-widest mb-1">Booking ID</p>
-                            <p className="font-mono font-bold text-cinemaGold text-lg tracking-wider">{bookingId || "..."}</p>
+                            <p className="font-mono font-bold text-cinemaRed text-lg tracking-wider">{bookingId || "..."}</p>
                         </div>
                         <div>
                             <p className="text-gray-500 uppercase text-[10px] tracking-widest mb-1">Date</p>
@@ -138,13 +138,13 @@ export default function BookingConfirmation() {
                         </div>
                         <div className="text-right">
                             <p className="text-gray-500 uppercase text-[10px] tracking-widest mb-1">Total Paid</p>
-                            <p className="font-bold text-cinemaGold text-lg px-2 rounded bg-cinemaGold/10 inline-block">₹{totalPrice}</p>
+                            <p className="font-bold text-cinemaRed text-lg px-2 rounded bg-cinemaRed/10 inline-block">₹{totalPrice}</p>
                         </div>
                     </div>
                 </div>
 
-                {/* Bottom Gold Bar */}
-                <div className="h-2 w-full bg-gradient-to-r from-yellow-600 via-cinemaGold to-yellow-600" />
+                {/* Bottom Red Bar */}
+                <div className="h-2 w-full bg-gradient-to-r from-red-900 via-cinemaRed to-red-900" />
             </div>
 
             {/* Action Buttons */}

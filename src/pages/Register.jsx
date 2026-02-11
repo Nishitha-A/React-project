@@ -58,17 +58,17 @@ export default function Register() {
                 className="absolute top-0 left-0 w-full h-full bg-cover bg-center opacity-40 pointer-events-none"
                 style={{ backgroundImage: "url('https://www.shutterstock.com/image-photo/golden-popcorn-box-next-empty-600nw-2629640393.jpg')" }}
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-yellow-200/20 to-yellow pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-red-900/20 to-cinemaRed/10 pointer-events-none" />
 
 
             <div className="w-full max-w-md rounded-2xl bg-[#121212] p-8 shadow-[0_0_50px_rgba(0,0,0,0.8)] border border-white/20 relative z-20 backdrop-blur-sm">
 
                 <div className="flex flex-col items-center mb-4">
-                    <div className="w-12 h-12 rounded-full bg-cinemaGold/10 flex items-center justify-center mb-4 text-cinemaGold border border-cinemaGold/20">
-                        <img src="logo2.png" alt="logo" className="w-12 h-12 border-4 border-cinemaGold/20 rounded-full" />
+                    <div className="w-12 h-12 rounded-full bg-cinemaRed/10 flex items-center justify-center mb-4 text-cinemaRed border border-cinemaRed/20">
+                        <img src="logo2.png" alt="logo" className="w-12 h-12 border-4 border-cinemaRed/20 rounded-full" />
                     </div>
                     <h1 className="text-3xl font-black text-white tracking-tighter">
-                        Join BHARAT<span className="text-cinemaGold">SCREEN</span>
+                        Join BHARAT<span className="text-cinemaRed">SCREEN</span>
                     </h1>
                     <p className="text-gray-400 mt-2 text-sm">
                         Start your premium cinema journey today.
@@ -90,7 +90,7 @@ export default function Register() {
                             type="text"
                             id="name"
                             required
-                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaGold focus:ring-1 focus:ring-cinemaGold focus:outline-none transition-all placeholder:text-gray-700"
+                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaRed focus:ring-1 focus:ring-cinemaRed focus:outline-none transition-all placeholder:text-gray-700"
                             placeholder="Enter your sweet name"
                             value={formData.name}
                             onChange={handleChange}
@@ -104,7 +104,7 @@ export default function Register() {
                             type="email"
                             id="email"
                             required
-                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaGold focus:ring-1 focus:ring-cinemaGold focus:outline-none transition-all placeholder:text-gray-700"
+                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaRed focus:ring-1 focus:ring-cinemaRed focus:outline-none transition-all placeholder:text-gray-700"
                             placeholder="user@gmail.com"
                             value={formData.email}
                             onChange={handleChange}
@@ -118,7 +118,7 @@ export default function Register() {
                             type="password"
                             id="password"
                             required
-                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaGold focus:ring-1 focus:ring-cinemaGold focus:outline-none transition-all placeholder:text-gray-700"
+                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaRed focus:ring-1 focus:ring-cinemaRed focus:outline-none transition-all placeholder:text-gray-700"
                             placeholder="••••••••"
                             value={formData.password}
                             onChange={handleChange}
@@ -132,7 +132,7 @@ export default function Register() {
                             type="password"
                             id="confirmPassword"
                             required
-                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaGold focus:ring-1 focus:ring-cinemaGold focus:outline-none transition-all placeholder:text-gray-700"
+                            className="w-full rounded-lg bg-black/50 border border-white/20 p-3 text-white focus:border-cinemaRed focus:ring-1 focus:ring-cinemaRed focus:outline-none transition-all placeholder:text-gray-700"
                             placeholder="••••••••"
                             value={formData.confirmPassword}
                             onChange={handleChange}
@@ -141,7 +141,7 @@ export default function Register() {
 
                     <button
                         type="submit"
-                        className="mt-4 w-full rounded-lg bg-cinemaGold p-3 font-bold text-black uppercase tracking-wider hover:bg-white hover:scale-[1.02] active:scale-[0.98] transition-all shadow-[0_0_20px_rgba(245,197,24,0.3)]"
+                        className="mt-4 w-full rounded-lg bg-cinemaRed p-3 font-bold text-black uppercase tracking-wider hover:bg-white hover:scale-[1.02] active:scale-[0.98] transition-all shadow-[0_0_20px_rgba(229,9,20,0.3)]"
                     >
                         Create Account
                     </button>
@@ -149,7 +149,7 @@ export default function Register() {
 
                 <p className="mt-4 text-center text-sm text-gray-500">
                     Already have an account?{' '}
-                    <Link to="/login" className="text-cinemaGold font-bold hover:text-white hover:underline transition-colors">
+                    <Link to="/login" className="text-cinemaRed font-bold hover:text-white hover:underline transition-colors">
                         Sign In
                     </Link>
                 </p>
